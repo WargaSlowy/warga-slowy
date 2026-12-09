@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:18:21+00:00",
+  "updatedAt": "2026-12-09T20:52:44+00:00",
   "videos": [
     {
       "id": "pDHQZmfqLIw",
@@ -77,13 +77,6 @@
           "publishedAt": "2026-11-10T11:08:12Z"
         },
         {
-          "id": "UgwfWrZTCodg4aRb81J4AaABAg",
-          "author": "@nichola.7187",
-          "text": "10 jam?, bro kamu meremehkan kuota byu ku",
-          "likeCount": 0,
-          "publishedAt": "2026-11-10T10:29:43Z"
-        },
-        {
           "id": "UgzV1gCGn_PdFJel6mJ4AaABAg",
           "author": "@kaerazu_zu",
           "text": "makasih bg ilmu gratis lagi",
@@ -96,13 +89,6 @@
           "text": "ahhhh, obat tidur nih 😹",
           "likeCount": 0,
           "publishedAt": "2026-11-10T10:34:35Z"
-        },
-        {
-          "id": "Ugwie7HteJBpmQrySgd4AaABAg",
-          "author": "@mhdyesa",
-          "text": "ilmu lagi ajaaa",
-          "likeCount": 0,
-          "publishedAt": "2026-11-15T02:00:39Z"
         },
         {
           "id": "Ugwwz1VeQyPYDfixPYZ4AaABAg",
@@ -119,13 +105,6 @@
           "publishedAt": "2026-11-10T14:19:52Z"
         },
         {
-          "id": "UgzJhM5acZB1rbJqB4R4AaABAg",
-          "author": "@eusford",
-          "text": "saingan pzn ini mah",
-          "likeCount": 0,
-          "publishedAt": "2026-11-10T11:34:15Z"
-        },
-        {
           "id": "Ugw9koniukHoTkMRXd94AaABAg",
           "author": "@code4_4",
           "text": "🎉🎉🎉",
@@ -133,11 +112,32 @@
           "publishedAt": "2026-11-10T10:05:31Z"
         },
         {
+          "id": "UgzJhM5acZB1rbJqB4R4AaABAg",
+          "author": "@eusford",
+          "text": "saingan pzn ini mah",
+          "likeCount": 0,
+          "publishedAt": "2026-11-10T11:34:15Z"
+        },
+        {
           "id": "UgwEPgVJHbvTSKL4U394AaABAg",
           "author": "@alfisy123",
           "text": "bang tolong buat oop juga",
           "likeCount": 0,
           "publishedAt": "2026-11-15T11:44:43Z"
+        },
+        {
+          "id": "UgwfWrZTCodg4aRb81J4AaABAg",
+          "author": "@nichola.7187",
+          "text": "10 jam?, bro kamu meremehkan kuota byu ku",
+          "likeCount": 0,
+          "publishedAt": "2026-11-10T10:29:43Z"
+        },
+        {
+          "id": "Ugwie7HteJBpmQrySgd4AaABAg",
+          "author": "@mhdyesa",
+          "text": "ilmu lagi ajaaa",
+          "likeCount": 0,
+          "publishedAt": "2026-11-15T02:00:39Z"
         },
         {
           "id": "UgxsXTAWEHLf4y12Kr54AaABAg",
@@ -168,25 +168,11 @@
           "publishedAt": "2026-10-25T11:28:51Z"
         },
         {
-          "id": "UgwOaPXUpgb4l5zSdZR4AaABAg",
-          "author": "@BroByDefault",
-          "text": "Mantap",
-          "likeCount": 0,
-          "publishedAt": "2026-11-02T11:29:59Z"
-        },
-        {
           "id": "Ugw4dBN85pan-f8T1Ph4AaABAg",
           "author": "@OveerrFloowZoonee",
           "text": "Wehh mantap, wkwkw semangT lH ini buat kernel.😂",
           "likeCount": 0,
           "publishedAt": "2026-10-25T16:11:17Z"
-        },
-        {
-          "id": "UgwQzt2j77hGxkvix3V4AaABAg",
-          "author": "@idamsufiana",
-          "text": "👍🏻👍🏻",
-          "likeCount": 0,
-          "publishedAt": "2026-10-26T05:28:25Z"
         },
         {
           "id": "UgzF_R5gkR6aRcww9KV4AaABAg",
@@ -196,11 +182,11 @@
           "publishedAt": "2026-10-25T11:55:17Z"
         },
         {
-          "id": "UgxNabLUK24gsLCAS_F4AaABAg",
-          "author": "@denyr024",
-          "text": "Bang bikin tutorial cara membuat kernel",
+          "id": "UgwOaPXUpgb4l5zSdZR4AaABAg",
+          "author": "@BroByDefault",
+          "text": "Mantap",
           "likeCount": 0,
-          "publishedAt": "2026-11-08T15:43:37Z"
+          "publishedAt": "2026-11-02T11:29:59Z"
         },
         {
           "id": "UgyK8rxOKc1dMaYt9Ql4AaABAg",
@@ -208,6 +194,20 @@
           "text": "Mas, Subtitle /CC nya gak ada yaa ? soal nya ada suara yang gak kedengaran jelas",
           "likeCount": 1,
           "publishedAt": "2026-10-25T12:10:26Z"
+        },
+        {
+          "id": "UgwQzt2j77hGxkvix3V4AaABAg",
+          "author": "@idamsufiana",
+          "text": "👍🏻👍🏻",
+          "likeCount": 0,
+          "publishedAt": "2026-10-26T05:28:25Z"
+        },
+        {
+          "id": "UgxNabLUK24gsLCAS_F4AaABAg",
+          "author": "@denyr024",
+          "text": "Bang bikin tutorial cara membuat kernel",
+          "likeCount": 0,
+          "publishedAt": "2026-11-08T15:43:37Z"
         }
       ]
     }
