@@ -41,3 +41,5 @@ clean:
 # Needs YOUTUBE_API_KEY in the shell environment, e.g. `YOUTUBE_API_KEY=... make comments`.
 comments:
 	python3 scripts/fetch_youtube_comments.py --out comments.json
+
+# build 1
