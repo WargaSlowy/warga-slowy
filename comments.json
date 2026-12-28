@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:14:16+00:00",
+  "updatedAt": "2026-12-28T06:22:38+00:00",
   "videos": [
     {
       "id": "OidXN3ZsiPk",
@@ -84,18 +84,18 @@
       "publishedAt": "2026-11-25T06:21:37Z",
       "comments": [
         {
-          "id": "UgxNFqL6dS3zr6xMtSF4AaABAg",
-          "author": "@roovqi",
-          "text": "akhirnya bisa tidur nyenyak malem ini mint",
-          "likeCount": 0,
-          "publishedAt": "2026-11-25T06:38:17Z"
-        },
-        {
           "id": "UgyYL3ADpjLFjv7_kUJ4AaABAg",
           "author": "@rezamaulana89",
           "text": "gas marathon semalem",
           "likeCount": 0,
           "publishedAt": "2026-11-26T10:44:06Z"
+        },
+        {
+          "id": "UgxNFqL6dS3zr6xMtSF4AaABAg",
+          "author": "@roovqi",
+          "text": "akhirnya bisa tidur nyenyak malem ini mint",
+          "likeCount": 0,
+          "publishedAt": "2026-11-25T06:38:17Z"
         },
         {
           "id": "UgysJir9lsV-Ml7nVeZ4AaABAg",
